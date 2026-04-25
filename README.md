@@ -4,7 +4,7 @@
 
 Prototype **machine learning** berbasis [Streamlit](https://streamlit.io) untuk memperkirakan potensi **lulus (graduate)** vs **dropout** berdasarkan data akademik, demografis, dan indikator ekonomi.
 
-**Aplikasi langsung (Streamlit Community Cloud):** _tempel URL Streamlit setelah deploy (mis. `https://xxxxx.streamlit.app`)_
+**Aplikasi langsung (Streamlit Community Cloud):** _https://sistem-prediksi-siswa.streamlit.app_
 
 ---
 
