@@ -107,6 +107,15 @@ streamlit run app.py
 
 Link prototype: [https://sistem-prediksi-siswa.streamlit.app/]
 
+## Performa Model Machine Learning
+
+Model **Random Forest** yang dibangun telah dievaluasi dan menunjukkan performa yang sangat baik:
+
+- **Accuracy (93.11%)**: Menunjukkan bahwa secara keseluruhan, model mampu mengklasifikasikan 93.11% data siswa dengan benar ke dalam kategori yang tepat (Graduate, Dropout, atau Enrolled).
+- **F1-Score (91.17%)**: Metrik ini merupakan rata-rata harmonik dari *Precision* dan *Recall*. Nilai 91.17% menunjukkan bahwa model sangat seimbang; mampu mendeteksi siswa berisiko dropout dengan akurat sekaligus meminimalkan kesalahan prediksi pada siswa yang sebenarnya aman.
+- **AUC-ROC (97.21%)**: Menandakan bahwa model memiliki kemampuan yang sangat luar biasa dan andal dalam membedakan kelas siswa yang berpotensi dropout dan tidak.
+- **CV F1-Score (87.62% ±1.63%)**: Hasil pengujian silang (*Cross-Validation*) ini menunjukkan bahwa model stabil dan tidak *overfitting*, sehingga performanya diprediksi tetap konsisten saat menghadapi data baru.
+
 ## Conclusion
 
 Berdasarkan analisis data dan pemodelan yang telah dilakukan, berikut kesimpulan dari proyek ini:
@@ -121,7 +130,7 @@ Berdasarkan analisis data dan pemodelan yang telah dilakukan, berikut kesimpulan
 
 5. **Usia saat pendaftaran berpengaruh** — Siswa yang mendaftar di usia lebih tua cenderung memiliki risiko dropout lebih tinggi.
 
-6. **Model Random Forest berhasil dibangun** dengan performa yang baik dalam mendeteksi siswa berpotensi dropout, menggunakan `class_weight='balanced'` dan hyperparameter tuning via `RandomizedSearchCV`.
+6. **Model Random Forest berhasil dibangun** dengan tingkat akurasi yang tinggi (93.11%) dalam mendeteksi siswa berpotensi dropout, menggunakan `class_weight='balanced'` dan hyperparameter tuning via `RandomizedSearchCV`.
 
 ### Rekomendasi Action Items
 
